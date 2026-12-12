@@ -1,5 +1,5 @@
-# Data science portfolio
+# Deng Borui · Data Science Portfolio
 
-This repository publishes Deng Borui's data science portfolio with GitHub Pages. The site entry file is `index.md`, and the figures are in the repository root.
+[Open the GitHub Pages portfolio](https://barry12231.github.io/data-science-portfolio/)
 
-The featured project is [Iris petal measurements](https://github.com/BArry12231/data-science-project). The analysis, source data, and reproduction steps are in that repository.
+This site presents the CISC7204 semester project on Guangzhou e-bike governance, the two course assignments, and the original Iris practice project. The [project repository](https://github.com/BArry12231/data-science-project) contains the analysis code, figures, and reproduction instructions.
